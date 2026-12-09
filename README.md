@@ -1,2 +1,17 @@
 # ghw-open-source-week
-Tiny static welcome page built during MLH GHW Open Source Week
+
+A tiny static welcome page (`index.html`) built during MLH Global Hack Week: Open Source Week.
+
+## Usage
+
+Open `index.html` in any browser.
+
+## License
+
+MIT
+
+
+
+
+
+
